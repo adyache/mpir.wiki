@@ -9,7 +9,7 @@ To get and build MPIR.Net, follow the steps below:
 
 ### Get the sources
 
-Clone the MPIR.Net [repository](https://github.com/adyache/mpir) on GitHub.  This repository includes both MPIR and MPIR.Net.  MPIR.Net was forked from MPIR, and may soon become officially integrated with its repository.  When that happens, you will be able to get the latest stable release by cloning the MPIR repository, while MPIR.Net will be the development repository.
+Clone the MPIR.Net [repository](https://github.com/adyache/mpir) on GitHub.  This repository includes both MPIR and MPIR.Net.  MPIR.Net is a fork of [Brian Gladman's fork](https://github.com/BrianGladman/mpir) of [MPIR](https://github.com/wbhart/mpir), so you can clone any of these, which will only differ if there are unmerged pull requests.
 
 ### Build MPIR
 
